@@ -1,0 +1,43 @@
+plugins:
+  dating_enabled:
+    default: true
+    client: true
+  dating_show_nav_link:
+    default: true
+    client: true
+  dating_points_signup_bonus:
+    default: 20
+    min: 0
+    max: 100000
+  dating_points_unlock_cost:
+    default: 20
+    min: 0
+    max: 100000
+  dating_points_per_topic:
+    default: 5
+    min: 0
+    max: 1000
+  dating_points_per_reply:
+    default: 2
+    min: 0
+    max: 1000
+  dating_points_per_like_given:
+    default: 1
+    min: 0
+    max: 100
+  dating_points_per_like_received:
+    default: 1
+    min: 0
+    max: 100
+  dating_points_daily_earn_cap:
+    default: 30
+    min: 0
+    max: 100000
+  dating_max_photos:
+    default: 3
+    min: 1
+    max: 9
+  dating_relay_bot_username:
+    default: "hongxian_bot"
+  dating_relay_bot_name:
+    default: "红线小邮差"
